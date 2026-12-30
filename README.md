@@ -1,4 +1,8 @@
-### Hi, I'm **FuLu** 👋
+### Hi, I'm **FuLu** | 你好，我叫**糖福禄** 👋
+
+I like creating things, I'm so OCD so I love contributing things, and care about architecture.
+
+强迫症 令我忍不住贡献代码，忍不住优化架构设计。
 <!--
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=FuLuTang&show_icons=true&theme=tokyonight&cache_seconds=86400" height="165" />
